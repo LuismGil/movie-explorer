@@ -36,6 +36,10 @@
   .site-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1.75rem; border-top: 1px solid var(--cinema-rim); color: var(--cinema-muted); font-size: .75rem; }
   .site-footer > span { font-family: var(--font-display), sans-serif; }
   .site-footer > p { max-width: 34rem; }
+  .footer-social-group { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem .5rem; }
+  .footer-credit { display: flex; align-items: center; gap: .3rem; }
+  .footer-author-link { display: inline-flex; align-items: center; gap: .35rem; min-height: 44px; color: var(--cinema-text); text-decoration: underline; text-decoration-color: var(--cinema-muted); text-underline-offset: .2em; }
+  .footer-author-link:hover { color: var(--cinema-accent); text-decoration-color: currentColor; }
   .footer-social-link { display: inline-flex; align-items: center; gap: .5rem; min-height: 44px; padding: .5rem .875rem; border: 1px solid var(--cinema-rim); border-radius: 999px; color: var(--cinema-text); font-size: .8125rem; font-weight: 600; }
   .footer-social-link:hover { border-color: var(--cinema-accent); color: var(--cinema-accent); }
   .catalog-page { display: grid; gap: 3rem; }

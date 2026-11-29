@@ -13,6 +13,17 @@ describe('Footer', () => {
     expect(screen.getByText(messages.common.catalogAttribution)).toBeInTheDocument();
   });
 
+  it('credits Luis Gil and links his name to his GitHub profile', () => {
+    render(<Footer />);
+
+    const link = screen.getByRole('link', { name: messages.footer.githubLabel });
+    expect(link.closest('p')).toHaveTextContent(`${messages.footer.developedBy} ${messages.footer.developerName}`);
+    expect(link).toHaveAttribute('href', 'https://github.com/LuismGil');
+    expect(link).toHaveAttribute('target', '_blank');
+    expect(link).toHaveAttribute('rel', 'noopener noreferrer');
+    expect(link.querySelector('svg')).toHaveAttribute('aria-hidden', 'true');
+  });
+
   it('provides an accessible LinkedIn link that opens safely in a new tab', () => {
     render(<Footer />);
 

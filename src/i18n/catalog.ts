@@ -29,6 +29,9 @@ export const catalogMessages = {
     tagline: 'Seu próximo bom filme',
   },
   footer: {
+    developedBy: 'Desenvolvido por',
+    developerName: 'Luis Gil',
+    githubLabel: 'Luis Gil no GitHub (abre em uma nova aba)',
     linkedin: 'LinkedIn',
     linkedinLabel: 'LinkedIn do desenvolvedor (abre em uma nova aba)',
   },
