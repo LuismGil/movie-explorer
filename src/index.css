@@ -33,9 +33,11 @@
   .nav-ai::before { content: '✧'; color: var(--cinema-accent); font-size: 1.1rem; }
   .skip-link { position: fixed; top: -10rem; left: 1rem; z-index: 100; padding: 1rem; border-radius: .5rem; background: var(--cinema-accent); color: var(--cinema-on-accent); }
   .skip-link:focus { top: 1rem; }
-  .site-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; padding-block: 1.75rem; border-top: 1px solid var(--cinema-rim); color: var(--cinema-muted); font-size: .75rem; }
+  .site-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1.75rem; border-top: 1px solid var(--cinema-rim); color: var(--cinema-muted); font-size: .75rem; }
   .site-footer > span { font-family: var(--font-display), sans-serif; }
   .site-footer > p { max-width: 34rem; }
+  .footer-social-link { display: inline-flex; align-items: center; gap: .5rem; min-height: 44px; padding: .5rem .875rem; border: 1px solid var(--cinema-rim); border-radius: 999px; color: var(--cinema-text); font-size: .8125rem; font-weight: 600; }
+  .footer-social-link:hover { border-color: var(--cinema-accent); color: var(--cinema-accent); }
   .catalog-page { display: grid; gap: 3rem; }
   .catalog-intro { display: grid; grid-template-columns: 1.2fr 1fr; gap: 3rem; align-items: end; padding-block: 2.5rem 1rem; }
   .cinema-eyebrow { display: flex; align-items: center; gap: .625rem; font-family: var(--font-mono), monospace; font-size: .625rem; font-weight: 500; line-height: 1.8; text-transform: uppercase; letter-spacing: .14em; color: var(--cinema-muted); }

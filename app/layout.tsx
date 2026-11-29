@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import localFont from 'next/font/local';
+import { Footer } from '@/components/Footer';
 import Header from '@/components/Header';
 import { WatchlistProvider } from '@/context/WatchlistProvider';
 import { messages } from '@/i18n';
@@ -36,10 +37,7 @@ export default function RootLayout({
           <main id="main-content" tabIndex={-1} className="site-main outline-none">
             {children}
           </main>
-          <footer className="site-footer">
-            <span>{messages.navigation.appTitle}</span>
-            <p>{messages.common.catalogAttribution}</p>
-          </footer>
+          <Footer />
         </WatchlistProvider>
       </body>
     </html>

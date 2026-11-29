@@ -28,6 +28,10 @@ export const catalogMessages = {
     label: 'Navegação principal',
     tagline: 'Seu próximo bom filme',
   },
+  footer: {
+    linkedin: 'LinkedIn',
+    linkedinLabel: 'LinkedIn do desenvolvedor (abre em uma nova aba)',
+  },
   home: {
     searchLabel: 'Buscar filmes',
     searchPlaceholder: 'Buscar filmes...',
