@@ -1,4 +1,7 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
+import { createElement } from 'react';
+import { renderToStaticMarkup } from 'react-dom/server';
+import { Footer } from '@/components/Footer';
 
 const tmdb = vi.hoisted(() => ({
   fetchPopularMovies: vi.fn(),
@@ -17,6 +20,24 @@ afterEach(() => {
 });
 
 describe('catalog shell WebMCP', () => {
+  it('renders the same footer as the shared application layout', async () => {
+    tmdb.fetchPopularMovies.mockResolvedValue({
+      page: 1,
+      total_pages: 1,
+      total_results: 0,
+      results: [],
+    });
+
+    const response = await GET(new Request('http://localhost/'));
+    const shell = new DOMParser().parseFromString(await response.text(), 'text/html');
+    const shared = new DOMParser().parseFromString(
+      renderToStaticMarkup(createElement(Footer)),
+      'text/html',
+    );
+
+    expect(shell.querySelector('footer')?.outerHTML).toBe(shared.querySelector('footer')?.outerHTML);
+  });
+
   it('annotates the existing form and safely serializes the rendered movie data', async () => {
     const title = '</script><script>window.injected=true</script> & "Movie"';
     tmdb.searchMovies.mockResolvedValue({
