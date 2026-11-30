@@ -1,11 +1,11 @@
 # Stage 1: Base
-FROM node:20-alpine AS base
+FROM node:24-alpine AS base
 WORKDIR /app
 COPY package*.json ./
 RUN npm ci
 
 # Stage 2: Builder
-FROM node:20-alpine AS builder
+FROM node:24-alpine AS builder
 WORKDIR /app
 COPY --from=base /app/node_modules ./node_modules
 COPY . .
@@ -13,7 +13,7 @@ RUN npm run build
 RUN npm prune --omit=dev
 
 # Stage 3: Runner
-FROM gcr.io/distroless/nodejs20-debian12 AS runner
+FROM gcr.io/distroless/nodejs24-debian12 AS runner
 WORKDIR /app
 ENV NODE_ENV=production
 # MCP_HOST defaults to 0.0.0.0 in Docker so it is accessible from outside

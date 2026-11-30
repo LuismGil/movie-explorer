@@ -6,7 +6,7 @@ Independent Node.js runtime exposing five TMDB tools through **Streamable HTTP**
 
 ## Local Setup
 
-Use Node.js 22.13+ on the 22.x line or Node.js 24+. Node.js 20.19+ also satisfies the current tooling requirements on the 20.x line used by CI/Docker.
+Use Node.js 24.x. CI and Docker use the same Node.js major version.
 
 From the repository root:
 

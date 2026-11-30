@@ -121,7 +121,7 @@ Execution tracking: [`.ai/PLAN.md`](.ai/PLAN.md). Architecture: [`.ai/ARCHITECTU
 
 ### Prerequisites
 
-- Node.js 22.13+ on the 22.x line, or Node.js 24+ recommended for both packages. The current CI and Docker configurations use Node.js 20 (MCP lint tooling requires 20.19+ on that line).
+- Node.js 24.x for both packages. CI and Docker use Node.js 24; `.nvmrc` selects the same version for local development.
 - npm v9.0.0 or higher
 - A TMDB v3 API key
 

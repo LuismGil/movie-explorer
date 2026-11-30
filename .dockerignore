@@ -29,6 +29,9 @@ logs
 
 # Local tooling, credentials, and generated reports
 opencode.json
+.github/context-mode
+.kubera
+.tgrep
 testsprite_tests
 .lighthouseci
 playwright-report

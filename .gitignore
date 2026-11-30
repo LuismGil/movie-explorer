@@ -43,3 +43,8 @@ testsprite_tests/
 
 # Local agent configuration (may contain credentials)
 /opencode.json
+/.github/context-mode/
+/.kubera/
+
+# Kubera Mode Context - The Celestial Seeker (.tgrep index)
+.tgrep/
